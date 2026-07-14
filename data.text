@@ -1,0 +1,88 @@
+Brands
+│
+├── Id
+└── Name
+
+Categories
+│
+├── Id
+└── Name
+
+Products
+│
+├── Id
+├── Name
+├── BrandId
+├── CategoryId
+└── ImageUrl
+
+Stores
+│
+├── Id
+├── Name
+├── Website
+└── LogoUrl
+
+ProductPrices
+│
+├── Id
+├── ProductId
+├── StoreId
+├── Price
+└── LastUpdated
+
+
+
+Brands
+   │
+   │ 1
+   │
+   └──────────┐
+              │
+              ▼
+           Products
+              ▲
+              │
+   ┌──────────┘
+   │
+Categories
+
+Products
+     │
+     │ 1
+     ▼
+ProductPrices
+     ▲
+     │
+     │ 1
+Stores
+
+
+| Lesson | Topic                | Key Points                                                            |
+| ------ | -------------------- | --------------------------------------------------------------------- |
+| 1      | ASP.NET Core Web API | Created a Web API project with `.NET 8`                               |
+| 2      | Controllers          | Handle HTTP requests (`GET`, `POST`, `PUT`, `DELETE`)                 |
+| 3      | Routing              | `[Route("api/[controller]")]`, `[HttpGet]`, `[HttpPost]`              |
+| 4      | Swagger              | Test API endpoints without React                                      |
+| 5      | SQL Server           | Installed SQL Server using Docker                                     |
+| 6      | DBeaver              | Connected to SQL Server and managed the database                      |
+| 7      | Database Design      | Planned the database before coding                                    |
+| 8      | Tables               | Created `Brands`, `Categories`, `Products`, `Stores`, `ProductPrices` |
+| 9      | Primary Key          | Unique identifier for each row                                        |
+| 10     | Foreign Key          | Connects related tables and protects data integrity                   |
+| 11     | INSERT               | Added sample data into tables                                         |
+| 12     | SELECT               | Retrieved data from tables                                            |
+| 13     | JOIN                 | Combined multiple related tables into one result                      |
+| 14     | Dapper               | Executes SQL and maps results to C# objects                           |
+| 15     | Database Class       | Centralized SQL Server connection                                     |
+| 16     | appsettings.json     | Stored connection string outside the code                             |
+| 17     | Dependency Injection | Registered services with `AddScoped()`                                |
+| 18     | Repository Pattern   | SQL code moved into repositories                                      |
+| 19     | Service Layer        | Contains business logic                                               |
+| 20     | DTO                  | Objects sent to/from the frontend                                     |
+| 21     | ProductListDto       | Used for `GET /api/products`                                          |
+| 22     | ProductDetailsDto    | Used for `GET /api/products/{id}`                                     |
+| 23     | ProductPriceDto      | Represents one store's offer                                          |
+| 24     | Get Product By Id    | Returns one product with all its store prices                         |
+
+
